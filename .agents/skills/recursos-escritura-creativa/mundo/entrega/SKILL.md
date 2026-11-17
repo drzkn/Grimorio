@@ -1,20 +1,17 @@
 ---
 name: mundo-entrega
-description: >-
-  Pilar entrega (Sanderson, cap. Cómo crear un mundo): cómo llega la
-  ambientación al lector. Grill o evaluar cap/relato. Triggers "entrega del
-  mundo", "volcado", "exposición", "pirámide de abstracción", "curva de
-  aprendizaje", "evalúa entrega". Varios pilares → orquestadora mundo.
+description: Pilar entrega (exposición, pirámide, curva). Slash; varios → mundo.
+disable-model-invocation: true
 ---
 
 # Mundo — Entrega
 
-Reglas compartidas: [comun.md](../comun.md). Teoría: [teoria.md](teoria.md). Marco: [../teoria.md](../teoria.md).
+Reglas: [grill-protocol.md](../../grill-protocol.md), [comun.md](../comun.md). Teoría: [teoria.md](teoria.md).
 
 ## Flujo autónomo
 
 1. `iniciar-relato` si falta relato activo.
-2. Entrada en `comun.md` (proponer **Entrega**). Si marcan más pilares → orquestadora `mundo` y parar.
+2. Entrada en `comun.md` (proponer **Entrega**). Si marcan más → leer [../SKILL.md](../SKILL.md); parar.
 3. `foco` = {`entrega`}. Comprobar dependencias (`comun.md`).
 4. **Grill:** semilla, rondas, tope, confirmación y merge según `comun.md`; árbol = solo rama abajo. Leer `teoria.md`.
 5. **Evaluar:** fuentes y merge informe según `comun.md`; criterios abajo. **No** volcado esquema.

@@ -1,20 +1,17 @@
 ---
 name: finales
-description: >-
-  Pilar finales (Sanderson, cap. Humor, finales y revisiones): avalancha,
-  entrelazado de arcos, tragedia, muerte con propósito. Grill o evaluar cap/relato.
-  Triggers "final", "clímax", "sanderlancha", "avalancha", "tragedia", "evalúa
-  final". Varios pilares → orquestadora humor-finales.
+description: Pilar finales (avalancha, tragedia, muertes). Slash; varios → humor-finales.
+disable-model-invocation: true
 ---
 
 # Humor y finales — Finales
 
-Reglas: [comun.md](../comun.md). Teoría: [teoria.md](teoria.md). Marco: [../teoria.md](../teoria.md).
+Reglas: [grill-protocol.md](../../grill-protocol.md), [comun.md](../comun.md). Teoría: [teoria.md](teoria.md).
 
 ## Flujo autónomo
 
 1. `iniciar-relato` si falta relato activo.
-2. Entrada en `comun.md` (proponer **Finales**). Más pilares → orquestadora `humor-finales` y parar.
+2. Entrada en `comun.md` (proponer **Finales**). Si marcan más → leer [../SKILL.md](../SKILL.md); parar.
 3. `foco` = {`finales`}. Si faltan promesas/arcos: aviso según `comun.md`.
 4. **Grill** / **Evaluar** según `comun.md`.
 

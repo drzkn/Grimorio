@@ -1,17 +1,13 @@
 ---
 name: ppr-trama
 description: >-
-  Esquema y arquetipos de trama (Sanderson, cap. Cómo crear una trama): grill
-  que escribe esquema.md, evaluar estructura del relato. Triggers "esquema de
-  trama", "arquetipo", "construir la trama", "tres actos", "periplo del héroe",
-  "evalúa la estructura". No sustituye PPR ni sinopsis.
+  Esquema y arquetipos Sanderson: grill escribe esquema.md; evaluar estructura.
+  Tres actos, periplo, trama núcleo. No sustituye PPR ni sinopsis.
 ---
 
 # PPR — Trama (esquema y arquetipos)
 
-Teoría: [construir-trama.md](../construir-trama.md). Reglas grill: [comun.md](../comun.md) (formato rondas). **No** entra en la pregunta de pilares PPR.
-
-Respuesta al usuario en **español**.
+Carga: [grill-protocol.md](../grill-protocol.md), [construir-trama.md](../construir-trama.md). Merge/semilla PPR: [comun.md](../comun.md). **No** entra en la pregunta de pilares PPR.
 
 ## Entrada
 

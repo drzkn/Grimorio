@@ -1,20 +1,17 @@
 ---
 name: personaje-escalas
-description: >-
-  Pilar escalas (Sanderson, cap. Cómo crear un personaje): simpatía, resolución
-  y capacidad; empatía, apoyo y progreso; héroe emblemático. Grill o evaluar
-  cap/relato. Triggers "escalas del personaje", "simpatía resolución capacidad",
-  "héroe emblemático", "evalúa escalas". Varios pilares → orquestadora personaje.
+description: Pilar escalas (simpatía, resolución, capacidad). Slash; varios → personaje.
+disable-model-invocation: true
 ---
 
 # Personaje — Escalas
 
-Reglas compartidas: [comun.md](../comun.md). Teoría: [teoria.md](teoria.md). Marco: [../teoria.md](../teoria.md).
+Reglas: [grill-protocol.md](../../grill-protocol.md), [comun.md](../comun.md). Teoría: [teoria.md](teoria.md).
 
 ## Flujo autónomo
 
 1. `iniciar-relato` si falta relato activo.
-2. Entrada en `comun.md` (proponer **Escalas**). Si marcan más pilares → orquestadora `personaje` y parar.
+2. Entrada en `comun.md` (proponer **Escalas**). Si marcan más → leer [../SKILL.md](../SKILL.md); parar.
 3. `foco` = {`escalas`}. Dependencias: ninguna estricta (motivo difuso permitido si el foco es empatía).
 4. **Grill:** semilla, rondas, tope, confirmación y merge según `comun.md`; árbol = solo rama abajo. Leer `teoria.md`.
 5. **Evaluar:** fuentes y merge informe según `comun.md`; criterios abajo.

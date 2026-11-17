@@ -1,20 +1,17 @@
 ---
 name: magia-tercera-ley
-description: >-
-  Tercera ley de Sanderson (cap. Las leyes de la magia): ampliar lo que ya
-  hay antes de añadir; iceberg hueco. Grill o evaluar profundidad del
-  sistema y ambientación ligada. Triggers "tercera ley", "ampliar la magia",
-  "iceberg", "demasiados sistemas". Varias leyes → orquestadora leyes-magia.
+description: Tercera ley (ampliar, iceberg hueco). Slash; varias → leyes-magia.
+disable-model-invocation: true
 ---
 
 # Magia — Tercera ley
 
-Reglas compartidas: [comun.md](../comun.md). Teoría: [teoria.md](teoria.md). Marco: [../teoria.md](../teoria.md).
+Reglas: [grill-protocol.md](../../grill-protocol.md), [comun.md](../comun.md). Teoría: [teoria.md](teoria.md).
 
 ## Flujo autónomo
 
 1. `iniciar-relato` si falta relato activo.
-2. Entrada en `comun.md` (proponer **Tercera**). Si marcan más leyes → orquestadora `leyes-magia` y parar.
+2. Entrada en `comun.md` (proponer **Tercera**). Si marcan más → leer [../SKILL.md](../SKILL.md); parar.
 3. `foco` = {`tercera`}. Comprobar dependencias (`comun.md`).
 4. **Grill:** semilla, rondas, tope, confirmación y merge según `comun.md`; árbol = solo rama abajo. Leer `teoria.md`.
 5. **Evaluar:** fuentes y merge informe según `comun.md`; criterios abajo.

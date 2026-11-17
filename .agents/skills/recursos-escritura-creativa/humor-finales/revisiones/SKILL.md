@@ -1,20 +1,17 @@
 ---
 name: revisiones
-description: >-
-  Pilar revisiones (Sanderson, cap. Humor, finales y revisiones): borrador 1.0,
-  guía jerárquica, versiones 2.0–5.0, alfa/beta, pasada de prosa. Grill del
-  proceso o evaluar manuscrito. Triggers "revisión", "guía de revisión",
-  "borrador 2.0", "lectores beta". Varios pilares → orquestadora humor-finales.
+description: Pilar revisiones (borrador 1.0–5.0, alfa/beta). Slash; varios → humor-finales.
+disable-model-invocation: true
 ---
 
 # Humor y finales — Revisiones
 
-Reglas: [comun.md](../comun.md). Teoría: [teoria.md](teoria.md). Marco: [../teoria.md](../teoria.md).
+Reglas: [grill-protocol.md](../../grill-protocol.md), [comun.md](../comun.md). Teoría: [teoria.md](teoria.md).
 
 ## Flujo autónomo
 
 1. `iniciar-relato` si falta relato activo.
-2. Entrada en `comun.md` (proponer **Revisiones**). Más pilares → orquestadora `humor-finales` y parar.
+2. Entrada en `comun.md` (proponer **Revisiones**). Si marcan más → leer [../SKILL.md](../SKILL.md); parar.
 3. `foco` = {`revisiones`}.
 4. **Grill** = planificar guía y fases. **Evaluar** = relato entero (proceso), salvo que el escritor pida solo capítulo para retoques en lista.
 

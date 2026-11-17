@@ -1,20 +1,17 @@
 ---
 name: caracterizacion-dialogo
-description: >-
-  Pilar diálogo (Sanderson, cap. Caracterización): conversación, acotaciones,
-  voz, curva emocional en charla. Grill o evaluar cap/relato. Triggers
-  "diálogo", "voces", "acotaciones", "evalúa diálogo". Varios pilares →
-  orquestadora caracterizacion.
+description: Pilar diálogo (voz, acotaciones). Slash; varios → caracterizacion.
+disable-model-invocation: true
 ---
 
 # Caracterización — Diálogo
 
-Reglas: [comun.md](../comun.md). Teoría: [teoria.md](teoria.md). Marco: [../teoria.md](../teoria.md).
+Reglas: [grill-protocol.md](../../grill-protocol.md), [comun.md](../comun.md). Teoría: [teoria.md](teoria.md).
 
 ## Flujo autónomo
 
 1. `iniciar-relato` si falta relato activo.
-2. Entrada en `comun.md` (proponer **Diálogo**). Más pilares → orquestadora `caracterizacion` y parar.
+2. Entrada en `comun.md` (proponer **Diálogo**). Si marcan más → leer [../SKILL.md](../SKILL.md); parar.
 3. `foco` = {`dialogo`}.
 4. **Grill** / **Evaluar** según `comun.md` y criterios abajo.
 

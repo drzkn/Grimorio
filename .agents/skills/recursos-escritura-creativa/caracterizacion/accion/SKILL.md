@@ -1,20 +1,17 @@
 ---
 name: caracterizacion-accion
-description: >-
-  Pilar acción (Sanderson, cap. Caracterización): promesa de progreso en
-  escena, jerga, verosimilitud, mini-arco. Grill o evaluar cap/relato. Triggers
-  "escena de acción", "combate", "evalúa acción". Varios pilares → orquestadora
-  caracterizacion.
+description: Pilar acción (promesa de escena, jerga). Slash; varios → caracterizacion.
+disable-model-invocation: true
 ---
 
 # Caracterización — Acción
 
-Reglas: [comun.md](../comun.md). Teoría: [teoria.md](teoria.md). Marco: [../teoria.md](../teoria.md).
+Reglas: [grill-protocol.md](../../grill-protocol.md), [comun.md](../comun.md). Teoría: [teoria.md](teoria.md).
 
 ## Flujo autónomo
 
 1. `iniciar-relato` si falta relato activo.
-2. Entrada en `comun.md` (**Acción**). Más pilares → orquestadora y parar.
+2. Entrada en `comun.md` (**Acción**). Si marcan más → leer [../SKILL.md](../SKILL.md); parar.
 3. `foco` = {`accion`}.
 4. **Grill** / **Evaluar**.
 

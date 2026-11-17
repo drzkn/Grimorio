@@ -1,20 +1,17 @@
 ---
 name: caracterizacion-introspeccion
-description: >-
-  Pilar introspección (Sanderson, cap. Caracterización): presupuesto
-  ombliguismo, migas de pensamiento, arco visible, mentira. Grill o evaluar
-  cap/relato. Triggers "introspección", "ombliguismo", "interioridad". Varios
-  pilares → orquestadora caracterizacion.
+description: Pilar introspección (ombliguismo, migas, arco). Slash; varios → caracterizacion.
+disable-model-invocation: true
 ---
 
 # Caracterización — Introspección
 
-Reglas: [comun.md](../comun.md). Teoría: [teoria.md](teoria.md). Marco: [../teoria.md](../teoria.md).
+Reglas: [grill-protocol.md](../../grill-protocol.md), [comun.md](../comun.md). Teoría: [teoria.md](teoria.md).
 
 ## Flujo autónomo
 
 1. `iniciar-relato` si falta relato activo.
-2. Entrada en `comun.md` (**Introspección**). Más pilares → orquestadora y parar.
+2. Entrada en `comun.md` (**Introspección**). Si marcan más → leer [../SKILL.md](../SKILL.md); parar.
 3. `foco` = {`introspeccion`}. Comprobar arco en `promesas.md` / `personajes.md` si evalúas arco visible.
 4. **Grill** / **Evaluar**.
 

@@ -1,20 +1,17 @@
 ---
 name: caracterizacion-descripcion
-description: >-
-  Pilar descripción (Sanderson, cap. Caracterización): voz del POV al mirar,
-  plano de situación, anclajes, sentidos. Grill o evaluar cap/relato. Triggers
-  "descripción del personaje", "voz narrativa", "plano de situación". Varios
-  pilares → orquestadora caracterizacion.
+description: Pilar descripción (POV, plano de situación). Slash; varios → caracterizacion.
+disable-model-invocation: true
 ---
 
 # Caracterización — Descripción
 
-Reglas: [comun.md](../comun.md). Teoría: [teoria.md](teoria.md). Marco: [../teoria.md](../teoria.md).
+Reglas: [grill-protocol.md](../../grill-protocol.md), [comun.md](../comun.md). Teoría: [teoria.md](teoria.md).
 
 ## Flujo autónomo
 
 1. `iniciar-relato` si falta relato activo.
-2. Entrada en `comun.md` (proponer **Descripción**). Más pilares → orquestadora y parar.
+2. Entrada en `comun.md` (proponer **Descripción**). Si marcan más → leer [../SKILL.md](../SKILL.md); parar.
 3. `foco` = {`descripcion`}. Dependencia: `personajes.md` útil.
 4. **Grill** / **Evaluar** según `comun.md`.
 

@@ -1,20 +1,17 @@
 ---
 name: mundo-consistencia
-description: >-
-  Pilar consistencia (Sanderson, cap. Cómo crear un mundo): lógica interna vs
-  externa, misterio, limitaciones con causa. Grill o evaluar cap/relato.
-  Triggers "consistencia del mundo", "lógica interna", "misterio de
-  ambientación", "evalúa consistencia". Varios pilares → orquestadora mundo.
+description: Pilar consistencia (lógica interna, misterio). Slash; varios → mundo.
+disable-model-invocation: true
 ---
 
 # Mundo — Consistencia
 
-Reglas compartidas: [comun.md](../comun.md). Teoría: [teoria.md](teoria.md). Marco: [../teoria.md](../teoria.md).
+Reglas: [grill-protocol.md](../../grill-protocol.md), [comun.md](../comun.md). Teoría: [teoria.md](teoria.md).
 
 ## Flujo autónomo
 
 1. `iniciar-relato` si falta relato activo.
-2. Entrada en `comun.md` (proponer **Consistencia**). Si marcan más pilares → orquestadora `mundo` y parar.
+2. Entrada en `comun.md` (proponer **Consistencia**). Si marcan más → leer [../SKILL.md](../SKILL.md); parar.
 3. `foco` = {`consistencia`}. Comprobar dependencias (`comun.md`).
 4. **Grill:** semilla, rondas, tope, confirmación y merge según `comun.md`; árbol = solo rama abajo. Leer `teoria.md`.
 5. **Evaluar:** fuentes y merge informe según `comun.md`; criterios abajo. **No** volcado esquema.
