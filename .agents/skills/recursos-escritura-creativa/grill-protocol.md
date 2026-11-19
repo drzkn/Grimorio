@@ -4,16 +4,35 @@ Rutas: [index.json](index.json). Español. `<ruta>` / `nombre` / `notion_query` 
 
 Pilares = user-invoked. Orquestadora **lee** `SKILL.md` del pilar; no invoca la skill.
 
+## Confirmar skills (antes de lanzar)
+
+**Parar aquí** hasta `AskQuestion`. No leer `comun.md`, teoría, pilares, plantillas, `construir-trama.md`. No invocar `iniciar-relato`, `guarda-analisis`, `sinopsis`, `wikilinks`.
+
+`AskQuestion` — **Skills a lanzar** (`allow_multiple: true`):
+
+- Opciones = nombres `name:` **de este run**, no el pack entero. Incluir: orquestadora(s) tentada(s) + pilares/leyes que el mensaje nombra + `ppr-trama` si pide esquema. Varias familias tentadas → todas en la misma lista.
+- Enunciado: «¿Cuáles lanzo ahora? Quita las que no. Sin ninguna = paro.»
+- Slash de un pilar: esa skill en la lista; no asumirla.
+
+Cero marcas → parar. Cero lectura más del pack.
+
+Tras sí: cargar **solo** las marcadas (y `comun.md` de su familia). El resto no existe en este turno.
+
+Skill encadenada que aparezca **después** (`guarda-analisis`, `sinopsis`, `iniciar-relato`, volcado): **otro** `AskQuestion` de una línea antes. Sin marca/sí → saltar ese paso. No encadenar en silencio.
+
+Delegado (run ya confirmado): no repetir esta pregunta.
+
 ## Carga mínima
 
 Este orden. Nada más del pack.
 
-1. Este fichero.
-2. `comun.md` de la familia (`index.json`). No `plantillas.md`.
-3. Tras `foco`: `SKILL.md` + `teoria.md` de **cada** id en `foco` (Rama / Evaluar).
-4. `teoria.md` marco de familia **solo** si `|foco|>1`.
-5. `plantillas.md` **solo al persistir** (grill confirmado o informe).
-6. `construir-trama.md` **solo** `ppr-trama` o grill de arquetipo sin `esquema.md`.
+1. Este fichero + `index.json` (para armar la lista).
+2. **Confirmar skills** (arriba). Parar si vacío.
+3. `comun.md` de la familia confirmada. No `plantillas.md`.
+4. Tras `foco`: `SKILL.md` + `teoria.md` de **cada** id en `foco` **y** marcado en confirmar.
+5. `teoria.md` marco de familia **solo** si `|foco|>1`.
+6. `plantillas.md` **solo al persistir** (grill confirmado o informe).
+7. `construir-trama.md` **solo** si `ppr-trama` está marcada.
 
 ## Entrada
 
@@ -60,6 +79,7 @@ Orquestadora fija `foco`, `alcance`, `camino`. Pilar: su `teoria.md`; rama o cri
 ## No hacer (pack)
 
 - Copiar literal del libro fuente privado.
+- Lanzar skill del pack o encadenada sin `AskQuestion` de confirmación.
 - Asumir pilares sin `AskQuestion` (salvo delegado).
 - `sugerencia-capitulos` desde estas familias.
 - Citas o hechos no presentes en texto/plan.

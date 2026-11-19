@@ -8,7 +8,7 @@ description: >-
 
 # Leyes de la magia — Orquestadora
 
-Carga: [index.json](../index.json) `leyes-magia`, [grill-protocol.md](../grill-protocol.md), [comun.md](comun.md).
+Carga: [index.json](../index.json) `leyes-magia`, [grill-protocol.md](../grill-protocol.md). **Confirmar skills** antes de `comun.md`.
 
 | Ley | Ruta |
 |-----|------|
@@ -23,11 +23,12 @@ Dos o más leyes, o «pulir la magia» / «sistema de magia». `|foco|=1` → le
 
 ## Flujo
 
-1. `iniciar-relato` si falta.
-2. Entrada protocolo + `comun.md`. Genérico: proponer las cuatro, no asumirlas.
-3. `|foco|=1` → pilar autónomo; fin.
-4. Dependencias si `cero` ∉ `foco`.
-5. Carga mínima: teoría **solo** leyes en foco; marco si `|foco|>1`.
+1. Confirmar skills (`grill-protocol.md`). Parar si vacío.
+2. `iniciar-relato` solo si falta **y** quedó marcada.
+3. Entrada protocolo + `comun.md`. Genérico: proponer las cuatro, no asumirlas.
+4. `|foco|=1` → pilar autónomo; fin.
+5. Dependencias si `cero` ∉ `foco`.
+6. Carga mínima: teoría **solo** leyes en foco; marco si `|foco|>1`.
 
 Grill: orden **cero → segunda → primera → tercera** → un `sistema_magia.md` → pregunta PPR si aplica.
 

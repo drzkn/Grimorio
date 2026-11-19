@@ -7,12 +7,14 @@ description: >-
 
 # PPR — Trama (esquema y arquetipos)
 
-Carga: [grill-protocol.md](../grill-protocol.md), [construir-trama.md](../construir-trama.md). Merge/semilla PPR: [comun.md](../comun.md). **No** entra en la pregunta de pilares PPR.
+Carga: [grill-protocol.md](../grill-protocol.md). **Confirmar skills** antes de `construir-trama.md` / `comun.md`. **No** entra en la pregunta de pilares PPR.
 
 ## Entrada
 
-1. `iniciar-relato` si falta relato activo.
-2. `AskQuestion`: `Grill` (definir esquema) | `Evaluar` (auditar estructura en texto). Alcance = **relato entero** (no capítulo).
+1. Confirmar skills (`grill-protocol.md`); opciones típicas: `ppr-trama` (+ `iniciar-relato` si falta). Parar si vacío.
+2. `iniciar-relato` solo si marcada.
+3. `AskQuestion`: `Grill` (definir esquema) | `Evaluar` (auditar estructura en texto). Alcance = **relato entero** (no capítulo).
+4. Luego [construir-trama.md](../construir-trama.md) y [comun.md](../comun.md) (rondas).
 
 ## Semilla (grill)
 

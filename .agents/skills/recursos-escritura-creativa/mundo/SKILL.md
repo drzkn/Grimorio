@@ -8,7 +8,7 @@ description: >-
 
 # Mundo — Orquestadora
 
-Carga: [index.json](../index.json) `mundo`, [grill-protocol.md](../grill-protocol.md), [comun.md](comun.md).
+Carga: [index.json](../index.json) `mundo`, [grill-protocol.md](../grill-protocol.md). **Confirmar skills** antes de `comun.md`.
 
 | Pilar | Ruta |
 |-------|------|
@@ -22,11 +22,12 @@ Dos o tres pilares, o «worldbuilding» / «ambientación». `|foco|=1` → leer
 
 ## Flujo
 
-1. `iniciar-relato` si falta.
-2. Entrada protocolo + `comun.md`.
-3. `|foco|=1` → pilar autónomo; fin.
-4. Dependencias si `construccion` ∉ `foco`.
-5. Carga mínima: teoría **solo** pilares en foco; marco si `|foco|>1`. Semilla: `mundo.md`, `esquema.md`, `contexto.md` (solo lectura).
+1. Confirmar skills (`grill-protocol.md`). Parar si vacío.
+2. `iniciar-relato` solo si falta **y** quedó marcada.
+3. Entrada protocolo + `comun.md`.
+4. `|foco|=1` → pilar autónomo; fin.
+5. Dependencias si `construccion` ∉ `foco`.
+6. Carga mínima: teoría **solo** pilares en foco; marco si `|foco|>1`. Semilla: `mundo.md`, `esquema.md`, `contexto.md` (solo lectura).
 
 Grill: **construccion → consistencia → entrega** → un `mundo.md` → pregunta esquema si aplica.
 

@@ -10,10 +10,11 @@ Reglas: [grill-protocol.md](../../grill-protocol.md), [comun.md](../comun.md). T
 
 ## Flujo autónomo
 
-1. `iniciar-relato` si falta relato activo.
-2. Entrada en `comun.md` (**Introspección**). Si marcan más → leer [../SKILL.md](../SKILL.md); parar.
-3. `foco` = {`introspeccion`}. Comprobar arco en `promesas.md` / `personajes.md` si evalúas arco visible.
-4. **Grill** / **Evaluar**.
+1. Confirmar skills (`grill-protocol.md`). Parar si vacío.
+2. `iniciar-relato` solo si falta **y** quedó marcada.
+3. Entrada en `comun.md` (**Introspección**). Si marcan más → leer [../SKILL.md](../SKILL.md); parar.
+4. `foco` = {`introspeccion`}. Comprobar arco en `promesas.md` / `personajes.md` si evalúas arco visible.
+5. **Grill** / **Evaluar**.
 
 ## Rama del grill
 

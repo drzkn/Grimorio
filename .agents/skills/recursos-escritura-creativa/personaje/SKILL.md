@@ -8,7 +8,7 @@ description: >-
 
 # Personaje — Orquestadora
 
-Carga: [index.json](../index.json) `personaje`, [grill-protocol.md](../grill-protocol.md), [comun.md](comun.md).
+Carga: [index.json](../index.json) `personaje`, [grill-protocol.md](../grill-protocol.md). **Confirmar skills** antes de `comun.md`.
 
 | Pilar | Ruta |
 |-------|------|
@@ -22,11 +22,12 @@ Dos o tres pilares, o «construcción de personaje». `|foco|=1` → leer skill 
 
 ## Flujo
 
-1. `iniciar-relato` si falta.
-2. Entrada protocolo + `comun.md`.
-3. `|foco|=1` → pilar autónomo; fin.
-4. Dependencias `comun.md`.
-5. Carga mínima: teoría **solo** pilares en foco; marco si `|foco|>1`. Semilla: `personajes.md`, `esquema.md` `# Personajes`.
+1. Confirmar skills (`grill-protocol.md`). Parar si vacío.
+2. `iniciar-relato` solo si falta **y** quedó marcada.
+3. Entrada protocolo + `comun.md`.
+4. `|foco|=1` → pilar autónomo; fin.
+5. Dependencias `comun.md`.
+6. Carga mínima: teoría **solo** pilares en foco; marco si `|foco|>1`. Semilla: `personajes.md`, `esquema.md` `# Personajes`.
 
 Grill: **escalas → motivacion → limites** → un `personajes.md` → preguntas esquema / PPR si aplican.
 

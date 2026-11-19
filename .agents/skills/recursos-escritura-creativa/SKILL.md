@@ -8,7 +8,7 @@ description: >-
 
 # PPR — Orquestadora
 
-Carga: [index.json](index.json) `ppr`, [grill-protocol.md](grill-protocol.md), [comun.md](comun.md).
+Carga: [index.json](index.json) `ppr`, [grill-protocol.md](grill-protocol.md). **Confirmar skills** antes de `comun.md`.
 
 | Pilar | Ruta |
 |-------|------|
@@ -22,11 +22,12 @@ Dos o tres pilares, o «trabaja PPR». `|foco|=1` → leer skill del pilar; para
 
 ## Flujo
 
-1. `iniciar-relato` si falta.
-2. Entrada protocolo + `comun.md`.
-3. `|foco|=1` → pilar autónomo; fin.
-4. Dependencias `comun.md` si `promesa` ∉ `foco`.
-5. Carga mínima: teoría **solo** pilares en foco; marco `teoria.md` si `|foco|>1`. `esquema.md` si existe (arquetipos). No `construir-trama.md` si hay `esquema.md`.
+1. Confirmar skills (`grill-protocol.md`). Parar si vacío.
+2. `iniciar-relato` solo si falta **y** quedó marcada.
+3. Entrada protocolo + `comun.md`.
+4. `|foco|=1` → pilar autónomo; fin.
+5. Dependencias `comun.md` si `promesa` ∉ `foco`.
+6. Carga mínima: teoría **solo** pilares en foco; marco `teoria.md` si `|foco|>1`. `esquema.md` si existe (arquetipos). No `construir-trama.md` si hay `esquema.md`.
 
 Grill 2–3: semilla → árbol promesa → progreso → recompensa → un `promesas.md` → pregunta sinopsis si aplica.
 
