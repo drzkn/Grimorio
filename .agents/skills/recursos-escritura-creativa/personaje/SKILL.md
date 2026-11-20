@@ -27,8 +27,9 @@ Dos o tres pilares, o «construcción de personaje». `|foco|=1` → leer skill 
 3. Entrada protocolo + `comun.md`.
 4. `|foco|=1` → pilar autónomo; fin.
 5. Dependencias `comun.md`.
-6. Carga mínima: teoría **solo** pilares en foco; marco si `|foco|>1`. Semilla: `personajes.md`, `esquema.md` `# Personajes`.
+6. Carga mínima: teoría **solo** pilares en foco; marco si `|foco|>1` **y** no evaluar 2–N. Semilla: `personajes.md`, `esquema.md` `# Personajes`.
 
 Grill: **escalas → motivacion → limites** → un `personajes.md` → preguntas esquema / PPR si aplican.
 
-Evaluar: un informe → `guarda-analisis`.
+Evaluar 2–N: [grill-protocol.md](../grill-protocol.md) § Evaluar (`|foco|≥2`) — `eval_cli` en [index.json](../index.json).
+Evaluar 1: un informe en chat → `guarda-analisis`.

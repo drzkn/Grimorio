@@ -28,8 +28,9 @@ Dos a cuatro pilares, o «caracterización» / «voz». `|foco|=1` → leer skil
 3. Entrada protocolo + `comun.md`.
 4. `|foco|=1` → pilar autónomo; fin.
 5. Dependencias `comun.md`.
-6. Carga mínima: teoría **solo** pilares en foco; marco si `|foco|>1`. Semilla: `caracterizacion.md`, `personajes.md`, `promesas.md`.
+6. Carga mínima: teoría **solo** pilares en foco; marco si `|foco|>1` **y** no evaluar 2–N. Semilla: `caracterizacion.md`, `personajes.md`, `promesas.md`.
 
 Grill: **dialogo → descripcion → accion → introspeccion** → un `caracterizacion.md`.
 
-Evaluar: un informe → `guarda-analisis`.
+Evaluar 2–N: [grill-protocol.md](../grill-protocol.md) § Evaluar (`|foco|≥2`) — `eval_cli` en [index.json](../index.json).
+Evaluar 1: un informe en chat → `guarda-analisis`.
