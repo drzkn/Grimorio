@@ -1,76 +1,35 @@
 ---
 name: caracterizacion
 description: >-
-  Orquestadora caracterización (Sanderson, cap. Caracterización): diálogo,
-  descripción, acción e introspección. Delega a dialogo/, descripcion/, accion/,
-  introspeccion/. Un foco → skill de pilar. Triggers "caracterización", "voz del
-  autor", "las cuatro escrituras", grill/evaluar caracterización.
+  Caracterización Sanderson: diálogo, descripción, acción, introspección.
+  Grill o evaluar voz en prosa. Un pilar → carpeta. Quién es → personaje.
+  Atlas → mundo. Arco → PPR.
 ---
 
 # Caracterización — Orquestadora
 
-Coordina las cuatro escrituras. Reglas: [comun.md](comun.md). Marco: [teoria.md](teoria.md).
+Carga: [index.json](../index.json) `caracterizacion`, [grill-protocol.md](../grill-protocol.md). **Confirmar skills** antes de `comun.md`.
 
-| Pilar | Skill | Ruta |
-|-------|--------|------|
-| dialogo | `caracterizacion-dialogo` | [dialogo/SKILL.md](dialogo/SKILL.md) |
-| descripcion | `caracterizacion-descripcion` | [descripcion/SKILL.md](descripcion/SKILL.md) |
-| accion | `caracterizacion-accion` | [accion/SKILL.md](accion/SKILL.md) |
-| introspeccion | `caracterizacion-introspeccion` | [introspeccion/SKILL.md](introspeccion/SKILL.md) |
+| Pilar | Ruta |
+|-------|------|
+| dialogo | [dialogo/SKILL.md](dialogo/SKILL.md) |
+| descripcion | [descripcion/SKILL.md](descripcion/SKILL.md) |
+| accion | [accion/SKILL.md](accion/SKILL.md) |
+| introspeccion | [introspeccion/SKILL.md](introspeccion/SKILL.md) |
 
-## Cuándo usar
+## Cuándo
 
-- Dos a cuatro pilares tras `AskQuestion` en `comun.md`.
-- Petición genérica («caracterización», «voz», «mejorar diálogos»).
-- Más de un pilar marcado al invocar un skill de pilar.
+Dos a cuatro pilares, o «caracterización» / «voz». `|foco|=1` → leer skill del pilar; parar.
 
-**No** para quién es el personaje → `personaje`. **No** para PPR. **No** para atlas → `mundo-entrega`.
+## Flujo
 
-## Cuándo NO
+1. Confirmar skills (`grill-protocol.md`). Parar si vacío.
+2. `iniciar-relato` solo si falta **y** quedó marcada.
+3. Entrada protocolo + `comun.md`.
+4. `|foco|=1` → pilar autónomo; fin.
+5. Dependencias `comun.md`.
+6. Carga mínima: teoría **solo** pilares en foco; marco si `|foco|>1`. Semilla: `caracterizacion.md`, `personajes.md`, `promesas.md`.
 
-Un solo pilar → skill de pilar autónoma y parar.
+Grill: **dialogo → descripcion → accion → introspeccion** → un `caracterizacion.md`.
 
-## Flujo orquestador
-
-1. `iniciar-relato` si falta.
-2. `comun.md` entrada.
-3. `|foco|=1` → delegar pilar; fin.
-4. Dependencias `comun.md` (personajes / arco visible).
-5. Leer marco + pilares en **modo delegado** + `teoria.md` cada uno. Semilla: `caracterizacion.md`, `personajes.md`, `promesas.md`.
-
-### Grill (2–4)
-
-1. Semilla.
-2. Cerrado/abierto por pilar.
-3. Árbol **dialogo → descripcion → accion → introspeccion**.
-4. Rondas, confirmación.
-5. Un `caracterizacion.md`.
-6. Pregunta evaluar cap opcional (`comun.md`).
-
-### Evaluar (2–4)
-
-1. Fuentes.
-2. Criterios por pilar delegado.
-3. Un informe merge.
-4. `guarda-analisis`.
-
-## Modo delegado
-
-Solo rama grill o evaluar del pilar. Sin `AskQuestion`, sin ficheros.
-
-## No hacer
-
-- Orquestar con un solo pilar.
-- Duplicar `comun.md`.
-- Listado § No hacer de `comun.md`.
-
-## Relación
-
-| Skill | Rol |
-|-------|-----|
-| Pilares `caracterizacion-*` | Autónomos o delegados |
-| `personaje` | Lee `personajes.md` |
-| `recursor-escritura-creativa` | Arco; no invocar desde aquí |
-| `guarda-analisis` | Tras informe |
-| `mundo-entrega` | Pirámide / sala blanca atlas |
-| `chapter-editor` | Prosa; no sustituye esta pasada |
+Evaluar: un informe → `guarda-analisis`.

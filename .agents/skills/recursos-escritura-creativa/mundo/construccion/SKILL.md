@@ -1,23 +1,21 @@
 ---
 name: mundo-construccion
-description: >-
-  Pilar construcción (Sanderson, cap. Cómo crear un mundo): presupuesto de
-  ambientación, físico vs cultural, ramificar un gancho. Grill o evaluar
-  cap/relato. Triggers "construcción del mundo", "worldbuilding", "presupuesto
-  de ambientación", "evalúa construcción". Varios pilares → orquestadora mundo.
+description: Pilar construcción (presupuesto, ramificar). Slash; varios → mundo.
+disable-model-invocation: true
 ---
 
 # Mundo — Construcción
 
-Reglas compartidas: [comun.md](../comun.md). Teoría: [teoria.md](teoria.md). Marco: [../teoria.md](../teoria.md).
+Reglas: [grill-protocol.md](../../grill-protocol.md), [comun.md](../comun.md). Teoría: [teoria.md](teoria.md).
 
 ## Flujo autónomo
 
-1. `iniciar-relato` si falta relato activo.
-2. Entrada en `comun.md` (proponer **Construcción**). Si marcan más pilares → orquestadora `mundo` y parar.
-3. `foco` = {`construccion`}. Dependencias: ninguna.
-4. **Grill:** semilla, rondas, tope, confirmación y merge según `comun.md`; árbol = solo rama abajo. Leer `teoria.md`.
-5. **Evaluar:** fuentes y merge informe según `comun.md`; criterios abajo.
+1. Confirmar skills (`grill-protocol.md`). Parar si vacío.
+2. `iniciar-relato` solo si falta **y** quedó marcada.
+3. Entrada en `comun.md` (proponer **Construcción**). Si marcan más → leer [../SKILL.md](../SKILL.md); parar.
+4. `foco` = {`construccion`}. Dependencias: ninguna.
+5. **Grill:** semilla, rondas, tope, confirmación y merge según `comun.md`; árbol = solo rama abajo. Leer `teoria.md`.
+6. **Evaluar:** fuentes y merge informe según `comun.md`; criterios abajo.
 
 ## Rama del grill
 

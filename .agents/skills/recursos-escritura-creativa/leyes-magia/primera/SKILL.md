@@ -1,24 +1,21 @@
 ---
 name: magia-primera-ley
-description: >-
-  Primera ley de Sanderson (cap. Las leyes de la magia): comprensión del
-  lector proporcional al pago satisfactorio con magia; indicio; dura/blanda.
-  Grill o evaluar espectro y conflictos. Triggers "primera ley", "magia dura",
-  "magia blanda", "deus ex machina", "indicio de magia". Varias leyes →
-  orquestadora leyes-magia.
+description: Primera ley (dura/blanda, indicio, espectro). Slash; varias → leyes-magia.
+disable-model-invocation: true
 ---
 
 # Magia — Primera ley
 
-Reglas compartidas: [comun.md](../comun.md). Teoría: [teoria.md](teoria.md). Marco: [../teoria.md](../teoria.md).
+Reglas: [grill-protocol.md](../../grill-protocol.md), [comun.md](../comun.md). Teoría: [teoria.md](teoria.md).
 
 ## Flujo autónomo
 
-1. `iniciar-relato` si falta relato activo.
-2. Entrada en `comun.md` (proponer **Primera**). Si marcan más leyes → orquestadora `leyes-magia` y parar.
-3. `foco` = {`primera`}. Comprobar dependencias (`comun.md`).
-4. **Grill:** semilla, rondas, tope, confirmación y merge según `comun.md`; árbol = solo rama abajo. Leer `teoria.md`.
-5. **Evaluar:** fuentes y merge informe según `comun.md`; criterios abajo.
+1. Confirmar skills (`grill-protocol.md`). Parar si vacío.
+2. `iniciar-relato` solo si falta **y** quedó marcada.
+3. Entrada en `comun.md` (proponer **Primera**). Si marcan más → leer [../SKILL.md](../SKILL.md); parar.
+4. `foco` = {`primera`}. Comprobar dependencias (`comun.md`).
+5. **Grill:** semilla, rondas, tope, confirmación y merge según `comun.md`; árbol = solo rama abajo. Leer `teoria.md`.
+6. **Evaluar:** fuentes y merge informe según `comun.md`; criterios abajo.
 
 ## Rama del grill
 

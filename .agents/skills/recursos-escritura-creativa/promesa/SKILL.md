@@ -1,24 +1,22 @@
 ---
 name: ppr-promesa
-description: >-
-  Pilar promesa (Sanderson, cap. La trama): tono, arco, trama paraguas/nuclear.
-  Grill o evaluar cap/relato. Triggers "promesa", "promesas", "grill de
-  promesas", "tono de la historia", "evalúa promesas". Varios pilares →
-  orquestadora recursor-escritura-creativa.
+description: Pilar promesa (tono, arco, paraguas/nuclear). Slash; varios → PPR.
+disable-model-invocation: true
 ---
 
 # PPR — Promesa
 
-Reglas compartidas: [comun.md](../comun.md). Teoría: [teoria.md](teoria.md). Arquetipos: [construir-trama.md](../construir-trama.md).
+Reglas: [grill-protocol.md](../grill-protocol.md), [comun.md](../comun.md). Teoría: [teoria.md](teoria.md).
 
 ## Flujo autónomo
 
-1. `iniciar-relato` si falta relato activo.
-2. Entrada en `comun.md` (proponer **Promesa** en el enunciado). Si marcan más pilares → orquestadora `recursor-escritura-creativa` y parar.
-3. `foco` = {`promesa`}. `camino` grill o evaluar.
-4. Dependencias: ninguna.
-5. **Grill:** semilla, rondas, tope, confirmación y merge según `comun.md`; árbol = solo rama abajo. Leer `teoria.md`; marcar cerrado/abierto en decisiones de promesa.
-6. **Evaluar:** fuentes y merge informe según `comun.md`; criterios abajo.
+1. Confirmar skills (`grill-protocol.md`). Parar si vacío.
+2. `iniciar-relato` solo si falta **y** quedó marcada.
+3. Entrada en `comun.md` (proponer **Promesa** en el enunciado). Si marcan más → leer [../SKILL.md](../SKILL.md); parar.
+4. `foco` = {`promesa`}. `camino` grill o evaluar.
+5. Dependencias: ninguna.
+6. **Grill:** semilla, rondas, tope, confirmación y merge según `comun.md`; árbol = solo rama abajo. Leer `teoria.md`; marcar cerrado/abierto en decisiones de promesa.
+7. **Evaluar:** fuentes y merge informe según `comun.md`; criterios abajo.
 
 ## Rama del grill
 

@@ -1,23 +1,21 @@
 ---
 name: personaje-motivacion
-description: >-
-  Pilar motivación (Sanderson, cap. Cómo crear un personaje): motivo vs
-  objetivo, querer/necesitar, villano y antagonista, autoengaño. Grill o evaluar
-  cap/relato. Triggers "motivación del personaje", "motivo del villano",
-  "evalúa motivación". Varios pilares → orquestadora personaje.
+description: Pilar motivación (motivo vs objetivo, villano). Slash; varios → personaje.
+disable-model-invocation: true
 ---
 
 # Personaje — Motivación
 
-Reglas compartidas: [comun.md](../comun.md). Teoría: [teoria.md](teoria.md). Marco: [../teoria.md](../teoria.md).
+Reglas: [grill-protocol.md](../../grill-protocol.md), [comun.md](../comun.md). Teoría: [teoria.md](teoria.md).
 
 ## Flujo autónomo
 
-1. `iniciar-relato` si falta relato activo.
-2. Entrada en `comun.md` (proponer **Motivación**). Si marcan más pilares → orquestadora `personaje` y parar.
-3. `foco` = {`motivacion`}. Dependencias: nombre y función del personaje en semilla.
-4. **Grill:** semilla, rondas, tope, confirmación y merge según `comun.md`; árbol = solo rama abajo. Leer `teoria.md`.
-5. **Evaluar:** fuentes y merge informe según `comun.md`; criterios abajo.
+1. Confirmar skills (`grill-protocol.md`). Parar si vacío.
+2. `iniciar-relato` solo si falta **y** quedó marcada.
+3. Entrada en `comun.md` (proponer **Motivación**). Si marcan más → leer [../SKILL.md](../SKILL.md); parar.
+4. `foco` = {`motivacion`}. Dependencias: nombre y función del personaje en semilla.
+5. **Grill:** semilla, rondas, tope, confirmación y merge según `comun.md`; árbol = solo rama abajo. Leer `teoria.md`.
+6. **Evaluar:** fuentes y merge informe según `comun.md`; criterios abajo.
 
 ## Rama del grill
 

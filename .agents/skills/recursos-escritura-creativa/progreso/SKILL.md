@@ -1,23 +1,21 @@
 ---
 name: ppr-progreso
-description: >-
-  Pilar progreso (Sanderson, cap. La trama): ilusión de avance, hitos,
-  subtramas, ganchos. Grill o evaluar cap/relato. Triggers "progreso", "grill
-  de progreso", "page turner", "evalúa progreso". Varios pilares →
-  orquestadora recursor-escritura-creativa.
+description: Pilar progreso (hitos, page turner). Slash; varios → PPR.
+disable-model-invocation: true
 ---
 
 # PPR — Progreso
 
-Reglas compartidas: [comun.md](../comun.md). Teoría: [teoria.md](teoria.md). Arquetipos: [construir-trama.md](../construir-trama.md).
+Reglas: [grill-protocol.md](../grill-protocol.md), [comun.md](../comun.md). Teoría: [teoria.md](teoria.md).
 
 ## Flujo autónomo
 
-1. `iniciar-relato` si falta relato activo.
-2. Entrada en `comun.md` (proponer **Progreso**). Si marcan más pilares → orquestadora y parar.
-3. `foco` = {`progreso`}. Comprobar dependencias (`comun.md`).
-4. **Grill:** semilla, rondas, tope, confirmación y merge según `comun.md`; árbol = solo rama abajo. Leer `teoria.md`.
-5. **Evaluar:** fuentes y merge informe según `comun.md`; criterios abajo. **No** volcado sinopsis.
+1. Confirmar skills (`grill-protocol.md`). Parar si vacío.
+2. `iniciar-relato` solo si falta **y** quedó marcada.
+3. Entrada en `comun.md` (proponer **Progreso**). Si marcan más → leer [../SKILL.md](../SKILL.md); parar.
+4. `foco` = {`progreso`}. Comprobar dependencias (`comun.md`).
+5. **Grill:** semilla, rondas, tope, confirmación y merge según `comun.md`; árbol = solo rama abajo. Leer `teoria.md`.
+6. **Evaluar:** fuentes y merge informe según `comun.md`; criterios abajo. **No** volcado sinopsis.
 
 ## Rama del grill
 

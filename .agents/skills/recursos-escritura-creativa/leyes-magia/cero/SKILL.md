@@ -1,26 +1,22 @@
 ---
 name: magia-ley-cero
-description: >-
-  Ley cero de Sanderson (cap. Las leyes de la magia): decantarse por lo
-  impresionante. Grill o evaluar la semilla visual del sistema. Valora
-  espectacularidad 1–10; si nota ≤7, sugiere ideas para subirla. Triggers
-  "ley cero", "impresionante", "espectacular", "espectacularidad",
-  "valora lo espectacular", "imagen de magia", "semilla del sistema".
-  Varias leyes → orquestadora leyes-magia.
+description: Ley cero (imagen impresionante, nota espectacularidad). Slash; varias → leyes-magia.
+disable-model-invocation: true
 ---
 
 # Magia — Ley cero
 
-Reglas compartidas: [comun.md](../comun.md). Teoría: [teoria.md](teoria.md). Marco: [../teoria.md](../teoria.md).
+Reglas: [grill-protocol.md](../../grill-protocol.md), [comun.md](../comun.md). Teoría: [teoria.md](teoria.md).
 
 ## Flujo autónomo
 
-1. `iniciar-relato` si falta relato activo.
-2. Entrada en `comun.md` (proponer **Ley cero**). Si marcan más leyes → orquestadora `leyes-magia` y parar.
-3. `foco` = {`cero`}. `camino` grill o evaluar.
-4. Dependencias: ninguna.
-5. **Grill:** semilla, rondas, tope, confirmación y merge según `comun.md`; árbol = solo rama abajo. Leer `teoria.md`; marcar cerrado/abierto en imagen y poderes.
-6. **Evaluar:** fuentes y merge informe según `comun.md`; criterios abajo.
+1. Confirmar skills (`grill-protocol.md`). Parar si vacío.
+2. `iniciar-relato` solo si falta **y** quedó marcada.
+3. Entrada en `comun.md` (proponer **Ley cero**). Si marcan más → leer [../SKILL.md](../SKILL.md); parar.
+4. `foco` = {`cero`}. `camino` grill o evaluar.
+5. Dependencias: ninguna.
+6. **Grill:** semilla, rondas, tope, confirmación y merge según `comun.md`; árbol = solo rama abajo. Leer `teoria.md`; marcar cerrado/abierto en imagen y poderes.
+7. **Evaluar:** fuentes y merge informe según `comun.md`; criterios abajo.
 
 ## Rama del grill
 

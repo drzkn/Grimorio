@@ -47,6 +47,14 @@ Trasfondo en metáforas y dicción (pescador que sigue hablando de peces siendo 
 
 Mostrar odio por detalles observados, no por etiqueta («le cae mal»).
 
+## Comentar diálogo ajeno
+
+Un POV que comenta lo que dicen otros (para sí o a un tercero) caracteriza sobre todo a quien comenta. Úsalo cuando el subtexto del observador pesa más que la ráfaga de réplicas.
+
+## Mentira a terceros
+
+Réplica que contradice un hecho ya visto en página: el lector lo sabe, los demás personajes no. Distinto de narrador no fiable (ver [introspeccion/teoria.md](../introspeccion/teoria.md)).
+
 ## Checklist (grill / evaluar)
 
 Sin cita, no marcar fallo.
@@ -59,3 +67,5 @@ Sin cita, no marcar fallo.
 - [ ] ¿Adverbios de dicción o gestos innecesarios?
 - [ ] ¿Acotaciones acordes al número de participantes?
 - [ ] ¿Voces distinguibles sin depender solo de acotaciones?
+- [ ] ¿Hay escena donde el peso cae en quien comenta y no en el intercambio?
+- [ ] ¿Mentira a terceros coherente con lo que el lector ya vio?

@@ -1,22 +1,20 @@
 ---
 name: ppr-trama
 description: >-
-  Esquema y arquetipos de trama (Sanderson, cap. Cómo crear una trama): grill
-  que escribe esquema.md, evaluar estructura del relato. Triggers "esquema de
-  trama", "arquetipo", "construir la trama", "tres actos", "periplo del héroe",
-  "evalúa la estructura". No sustituye PPR ni sinopsis.
+  Esquema y arquetipos Sanderson: grill escribe esquema.md; evaluar estructura.
+  Tres actos, periplo, trama núcleo. No sustituye PPR ni sinopsis.
 ---
 
 # PPR — Trama (esquema y arquetipos)
 
-Teoría: [construir-trama.md](../construir-trama.md). Reglas grill: [comun.md](../comun.md) (formato rondas). **No** entra en la pregunta de pilares PPR.
-
-Respuesta al usuario en **español**.
+Carga: [grill-protocol.md](../grill-protocol.md). **Confirmar skills** antes de `construir-trama.md` / `comun.md`. **No** entra en la pregunta de pilares PPR.
 
 ## Entrada
 
-1. `iniciar-relato` si falta relato activo.
-2. `AskQuestion`: `Grill` (definir esquema) | `Evaluar` (auditar estructura en texto). Alcance = **relato entero** (no capítulo).
+1. Confirmar skills (`grill-protocol.md`); opciones típicas: `ppr-trama` (+ `iniciar-relato` si falta). Parar si vacío.
+2. `iniciar-relato` solo si marcada.
+3. `AskQuestion`: `Grill` (definir esquema) | `Evaluar` (auditar estructura en texto). Alcance = **relato entero** (no capítulo).
+4. Luego [construir-trama.md](../construir-trama.md) y [comun.md](../comun.md) (rondas).
 
 ## Semilla (grill)
 

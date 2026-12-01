@@ -1,30 +1,28 @@
 ---
 name: caracterizacion-introspeccion
-description: >-
-  Pilar introspección (Sanderson, cap. Caracterización): presupuesto
-  ombliguismo, migas de pensamiento, arco visible, mentira. Grill o evaluar
-  cap/relato. Triggers "introspección", "ombliguismo", "interioridad". Varios
-  pilares → orquestadora caracterizacion.
+description: Pilar introspección (ombliguismo, migas, arco). Slash; varios → caracterizacion.
+disable-model-invocation: true
 ---
 
 # Caracterización — Introspección
 
-Reglas: [comun.md](../comun.md). Teoría: [teoria.md](teoria.md). Marco: [../teoria.md](../teoria.md).
+Reglas: [grill-protocol.md](../../grill-protocol.md), [comun.md](../comun.md). Teoría: [teoria.md](teoria.md).
 
 ## Flujo autónomo
 
-1. `iniciar-relato` si falta relato activo.
-2. Entrada en `comun.md` (**Introspección**). Más pilares → orquestadora y parar.
-3. `foco` = {`introspeccion`}. Comprobar arco en `promesas.md` / `personajes.md` si evalúas arco visible.
-4. **Grill** / **Evaluar**.
+1. Confirmar skills (`grill-protocol.md`). Parar si vacío.
+2. `iniciar-relato` solo si falta **y** quedó marcada.
+3. Entrada en `comun.md` (**Introspección**). Si marcan más → leer [../SKILL.md](../SKILL.md); parar.
+4. `foco` = {`introspeccion`}. Comprobar arco en `promesas.md` / `personajes.md` si evalúas arco visible.
+5. **Grill** / **Evaluar**.
 
 ## Rama del grill
 
 1. Presupuesto declarado (% o «poco / medio»).
-2. Patrón de estilo directo (migas).
+2. Patrón de estilo directo (migas) y ritmo que marca (lento vs puente a la siguiente escena).
 3. Qué debe verse del arco en página (sin diseñar arco nuevo).
 4. Secuela: arco cerrado vs primer paso.
-5. Narrador no fiable / secundarios sin POV.
+5. Narrador no fiable / mentira a otros (lector informado) / secundarios sin POV.
 
 Riesgos: bloques sin decisión, arco solo en ombligo, mentira incoherente.
 

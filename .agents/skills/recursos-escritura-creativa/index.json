@@ -1,0 +1,98 @@
+{
+  "protocolo": "grill-protocol.md",
+  "familias": {
+    "ppr": {
+      "orquestadora": "SKILL.md",
+      "comun": "comun.md",
+      "plantillas": "plantillas.md",
+      "teoria": "teoria.md",
+      "canon": ["promesas.md"],
+      "informe": ["analisis_ppr.md", "analisis_ppr_cap{N}.md"],
+      "orden": ["promesa", "progreso", "recompensa"],
+      "pilares": {
+        "promesa": ["promesa/SKILL.md", "promesa/teoria.md"],
+        "progreso": ["progreso/SKILL.md", "progreso/teoria.md"],
+        "recompensa": ["recompensa/SKILL.md", "recompensa/teoria.md"]
+      }
+    },
+    "trama": {
+      "orquestadora": "trama/SKILL.md",
+      "teoria": "construir-trama.md",
+      "comun": "comun.md",
+      "canon": ["esquema.md"],
+      "informe": ["analisis_trama.md"]
+    },
+    "leyes-magia": {
+      "orquestadora": "leyes-magia/SKILL.md",
+      "comun": "leyes-magia/comun.md",
+      "plantillas": "leyes-magia/plantillas.md",
+      "teoria": "leyes-magia/teoria.md",
+      "canon": ["sistema_magia.md"],
+      "informe": ["analisis_magia.md", "analisis_magia_cap{N}.md"],
+      "orden": ["cero", "segunda", "primera", "tercera"],
+      "pilares": {
+        "cero": ["leyes-magia/cero/SKILL.md", "leyes-magia/cero/teoria.md"],
+        "primera": ["leyes-magia/primera/SKILL.md", "leyes-magia/primera/teoria.md"],
+        "segunda": ["leyes-magia/segunda/SKILL.md", "leyes-magia/segunda/teoria.md"],
+        "tercera": ["leyes-magia/tercera/SKILL.md", "leyes-magia/tercera/teoria.md"]
+      }
+    },
+    "mundo": {
+      "orquestadora": "mundo/SKILL.md",
+      "comun": "mundo/comun.md",
+      "plantillas": "mundo/plantillas.md",
+      "teoria": "mundo/teoria.md",
+      "canon": ["mundo.md"],
+      "informe": ["analisis_mundo.md", "analisis_mundo_cap{N}.md"],
+      "orden": ["construccion", "consistencia", "entrega"],
+      "pilares": {
+        "entrega": ["mundo/entrega/SKILL.md", "mundo/entrega/teoria.md"],
+        "construccion": ["mundo/construccion/SKILL.md", "mundo/construccion/teoria.md"],
+        "consistencia": ["mundo/consistencia/SKILL.md", "mundo/consistencia/teoria.md"]
+      }
+    },
+    "personaje": {
+      "orquestadora": "personaje/SKILL.md",
+      "comun": "personaje/comun.md",
+      "plantillas": "personaje/plantillas.md",
+      "teoria": "personaje/teoria.md",
+      "canon": ["personajes.md"],
+      "informe": ["analisis_personajes.md", "analisis_personajes_cap{N}.md"],
+      "orden": ["escalas", "motivacion", "limites"],
+      "pilares": {
+        "escalas": ["personaje/escalas/SKILL.md", "personaje/escalas/teoria.md"],
+        "motivacion": ["personaje/motivacion/SKILL.md", "personaje/motivacion/teoria.md"],
+        "limites": ["personaje/limites/SKILL.md", "personaje/limites/teoria.md"]
+      }
+    },
+    "caracterizacion": {
+      "orquestadora": "caracterizacion/SKILL.md",
+      "comun": "caracterizacion/comun.md",
+      "plantillas": "caracterizacion/plantillas.md",
+      "teoria": "caracterizacion/teoria.md",
+      "canon": ["caracterizacion.md"],
+      "informe": ["analisis_caracterizacion.md", "analisis_caracterizacion_cap{N}.md"],
+      "orden": ["dialogo", "descripcion", "accion", "introspeccion"],
+      "pilares": {
+        "dialogo": ["caracterizacion/dialogo/SKILL.md", "caracterizacion/dialogo/teoria.md"],
+        "descripcion": ["caracterizacion/descripcion/SKILL.md", "caracterizacion/descripcion/teoria.md"],
+        "accion": ["caracterizacion/accion/SKILL.md", "caracterizacion/accion/teoria.md"],
+        "introspeccion": ["caracterizacion/introspeccion/SKILL.md", "caracterizacion/introspeccion/teoria.md"]
+      }
+    },
+    "humor-finales": {
+      "orquestadora": "humor-finales/SKILL.md",
+      "comun": "humor-finales/comun.md",
+      "plantillas": "humor-finales/plantillas.md",
+      "teoria": "humor-finales/teoria.md",
+      "canon": ["humor-finales.md", "revision.md"],
+      "informe": ["analisis_humor_finales.md", "analisis_humor_finales_cap{N}.md", "analisis_revision.md"],
+      "orden": ["humor", "finales", "revisiones"],
+      "pilares": {
+        "humor": ["humor-finales/humor/SKILL.md", "humor-finales/humor/teoria.md"],
+        "finales": ["humor-finales/finales/SKILL.md", "humor-finales/finales/teoria.md"],
+        "revisiones": ["humor-finales/revisiones/SKILL.md", "humor-finales/revisiones/teoria.md"]
+      }
+    }
+  }
+}
