@@ -99,6 +99,17 @@ Material de escritura basado en Sanderson. Entrada: `recursos-escritura-creativa
 
 Frase de disparo: «grill» o «evalúa» más el pilar (por ejemplo, «grill de la magia» o «evalúa el personaje»). Cada pilar lleva su propio `SKILL.md`.
 
+### Publicación (`.agents/skills/recursos-escritura-creativa/publicacion/`)
+
+Del manuscrito terminado al lector, según Sanderson (publicación tradicional y autopublicación). Grill o evaluación a nivel de relato. Con un solo pilar se usa su skill; con varios, la orquestadora `publicacion`.
+
+- **`publicacion-via`**: tradicional, autoedición, híbrido o editorial pequeña; anticipo, regalías, contrato. Frase: «vía de publicación», «tradicional o autoedición».
+- **`publicacion-envio`**: agente o envío directo, carta de presentación, muestras, señales de alarma. Frase: «agente literario», «carta de presentación».
+- **`publicacion-autoedicion`**: calidad externa, plataformas, precio, anuncios, estafas. Frase: «autopublicar», «Kindle Unlimited».
+- **`publicacion-promocion`**: siguiente libro, libreros y firmas, web, lista de correo, redes. Frase: «promoción del libro», «lista de correo».
+
+Envío y autoedición dependen de tener la vía decidida: si falta, la orquestadora empieza por `via`. Escribe `publicacion.md` (plan), `carta_presentacion.md` (si el grill de envío la redacta) y `analisis_publicacion.md` (informe). `revisiones` (en `humor-finales`) apunta aquí cuando el manuscrito está listo.
+
 ### Referencias compartidas
 
 No son skills: las leen otras skills.
@@ -114,13 +125,14 @@ No son skills: las leen otras skills.
 4. Tras cada capítulo: «guarda el contexto del capítulo» (`contexto-capitulo`).
 5. «Analiza este capítulo» (`chapter-editor`) y, si quieres, «lee el capítulo como lector» (`chapter-reader`).
 6. Cada cierto tiempo: «actualiza el contexto» (`build-context`).
+7. Manuscrito terminado: revisión de relato (`revisiones`) y después «publicación» (`publicacion`) para decidir vía, envío o autoedición y promoción.
 
 ## Estructura del repo
 
 ```
 .agents/skills/           skills del pack (una carpeta por skill)
   storyline/              backend StoryLine: mapa.md, plugin.md
-  recursos-escritura-creativa/   craft Sanderson
+  recursos-escritura-creativa/   craft Sanderson y publicación (publicacion/)
 .cursor/
   rules/                  reglas (git-ignored): relato activo, AI Hub
   mcp.json                MCP de Notion
