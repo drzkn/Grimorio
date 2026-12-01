@@ -4,7 +4,9 @@ Referencia compartida. Cargar con una línea al tocar caps fuente, notas, fichas
 
 ## Vault
 
-Path: `AGENTS.md`. Cada relato = `<relato>/`. Wikilinks resuelven desde esa raíz.
+Path: `AGENTS.md`. Wikilinks resuelven desde la raíz del vault. `<relato>` = `ruta` del relato activo.
+
+Backend `storyline`: excepciones en `storyline/mapa.md` → «Wikilinks».
 
 ## Sintaxis
 
