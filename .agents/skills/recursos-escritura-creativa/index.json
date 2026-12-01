@@ -93,6 +93,20 @@
         "finales": ["humor-finales/finales/SKILL.md", "humor-finales/finales/teoria.md"],
         "revisiones": ["humor-finales/revisiones/SKILL.md", "humor-finales/revisiones/teoria.md"]
       }
+    },
+    "publicacion": {
+      "orquestadora": "publicacion/SKILL.md",
+      "comun": "publicacion/comun.md",
+      "teoria": "publicacion/teoria.md",
+      "canon": ["publicacion.md", "carta_presentacion.md"],
+      "informe": ["analisis_publicacion.md"],
+      "orden": ["via", "envio", "autoedicion", "promocion"],
+      "pilares": {
+        "via": ["publicacion/via/SKILL.md", "publicacion/via/teoria.md"],
+        "envio": ["publicacion/envio/SKILL.md", "publicacion/envio/teoria.md"],
+        "autoedicion": ["publicacion/autoedicion/SKILL.md", "publicacion/autoedicion/teoria.md"],
+        "promocion": ["publicacion/promocion/SKILL.md", "publicacion/promocion/teoria.md"]
+      }
     }
   }
 }
