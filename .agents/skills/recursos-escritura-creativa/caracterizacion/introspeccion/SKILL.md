@@ -19,10 +19,10 @@ Reglas: [grill-protocol.md](../../grill-protocol.md), [comun.md](../comun.md). T
 ## Rama del grill
 
 1. Presupuesto declarado (% o «poco / medio»).
-2. Patrón de estilo directo (migas).
+2. Patrón de estilo directo (migas) y ritmo que marca (lento vs puente a la siguiente escena).
 3. Qué debe verse del arco en página (sin diseñar arco nuevo).
 4. Secuela: arco cerrado vs primer paso.
-5. Narrador no fiable / secundarios sin POV.
+5. Narrador no fiable / mentira a otros (lector informado) / secundarios sin POV.
 
 Riesgos: bloques sin decisión, arco solo en ombligo, mentira incoherente.
 

@@ -22,6 +22,7 @@ Reglas: [grill-protocol.md](../../grill-protocol.md), [comun.md](../comun.md). T
 2. Por personaje clave: particularidad, dosis, trasfondo en dicción.
 3. Curva: remansos / picos en escenas de charla.
 4. Ejercicio opcional: escena sin acotaciones (3+ voces) como meta de revisión.
+5. Comentario ajeno: escena donde el peso cae en quien comenta vs réplica directa. Mentira a terceros: réplica que contradice lo visto en página.
 
 Riesgos: monólogo disfrazado, tic en cada línea, emoción plana, «dijo furioso».
 

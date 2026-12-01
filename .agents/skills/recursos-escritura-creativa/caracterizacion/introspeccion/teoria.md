@@ -12,6 +12,8 @@ Cada bloque introspectivo debe lograr algo: mover escalas, defecto, motivo; evit
 
 Bloque largo: apertura entrecomillada; pensamiento **intermedio** que contradice el primer párrafo; cierre con decisión. Rompe muro de texto; sensación de debate interno, no monólogo estático.
 
+**Ritmo:** el estilo directo también controla velocidad. Lento e íntimo si el bloque se queda en la cabeza; rápido si el último pensamiento empuja a la siguiente escena (p. ej. discusión ya motivada). Puente a escena = el cierre deja al personaje listo para actuar.
+
 ## Arco visible (no diseñarlo aquí)
 
 Comprobar en texto que se ve:
@@ -26,6 +28,7 @@ Comprobar en texto que se ve:
 ## Mentira y secundarios sin POV
 
 - **Narrador no fiable:** introspección vs diálogo/descripción/acción en discordancia.
+- **Miente a otros (lector informado):** el POV oculta o cambia un hecho ya visto ante terceros; el lector lo sabe, ellos no. Ver también [dialogo/teoria.md](../dialogo/teoria.md) § Mentira a terceros.
 - **Secundario:** ~2,5 herramientas (diálogo, acción, media descripción); evitar ombligo del protagonista como muleta para explicar al otro.
 
 ## Checklist (grill / evaluar)
@@ -38,3 +41,4 @@ Sin cita, no marcar fallo.
 - [ ] ¿Arco (defecto activo, recaída) visible sin explicación explícita?
 - [ ] ¿Secundarios caracterizados sin ombligo extra?
 - [ ] ¿Mentira / no fiable coherente entre mente y escena?
+- [ ] ¿El bloque empuja a la siguiente escena o se queda en ombligo?

@@ -27,7 +27,7 @@ Solo al persistir. Merge: `comun.md`. Wikilinks en cabecera `**Fuente:**`.
 - **Trasfondo en la dicción:** …
 - **Particularidad y dosis:** …
 - **Qué nota al describir:** …
-- **Mentira / no fiable:** …
+- **Mentira / no fiable:** [POV miente en mente vs escena | miente a otros (lector informado)] …
 
 ## Acción
 - **Promesa típica de la escena:** [contar enemigos | recorrer | …]
@@ -36,7 +36,7 @@ Solo al persistir. Merge: `comun.md`. Wikilinks en cabecera `**Fuente:**`.
 
 ## Introspección
 - **Presupuesto:** [aprox. 20–30 % o estilo declarado]
-- **Estilo directo:** [migas: abre / contradice / cierra]
+- **Estilo directo:** [migas: abre / contradice / cierra] · [ritmo: lento | rápido] · [puente a escena: …]
 - **Arco visible:** [pasivo→activo; recaída; interno toca externo]
 - **Secuela:** [arco cerrado en este libro | primer paso ya es arco pleno]
 
