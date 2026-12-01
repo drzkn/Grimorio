@@ -41,8 +41,16 @@ Raíz de paths = vault (`AGENTS.md`). `<ruta>` = carpeta del libro. `<serie>` = 
 | Lecturas | `lectura/*.md` | `Revisiones/Lectura <modo> cap N.md`, `Revisiones/Lectura <modo> relato.md` |
 | Redline (`capitulo-revisado`) | Notion toggle | `Revisiones/Capítulo revisado cap N.md` |
 | Ilustraciones | `ilustraciones/N.png` | `Images/cap<N>.png` (incrementar `-2`, `-3`) |
+| Plan de publicación (`publicacion`) | `<ruta>/publicacion.md` | `Research/Publicación.md` |
+| Carta de presentación (`publicacion-envio`) | `<ruta>/carta_presentacion.md` | `Research/Carta de presentación.md` |
+| Informe de publicación | `<ruta>/analisis_publicacion.md` | `Revisiones/Análisis publicación.md` |
+| Versión del manuscrito (`revision.md`) | `<ruta>/revision.md` | `Research/Revisión.md` (el texto son las escenas; este fichero es la guía de fase) |
+| PPR por hilo (`promesas.md`) | `<ruta>/promesas.md` | `Research/Promesas.md` |
+| Esquema y arquetipos (`esquema.md`) | `<ruta>/esquema.md` | `Research/Esquema.md` |
 
 `Revisiones/` lleva ficheros sin `type:` en el frontmatter: el plugin los ignora y no ensucian vistas. Crear la carpeta si falta.
+
+Los documentos de publicación van en `Research/` sin `type: research`: el plugin no los muestra en la barra lateral Research, así que no se mezclan con las notas de trabajo. Para verlos en el plugin, añadir `type: research` y `researchType: note`.
 
 ## Notion: apagado
 
