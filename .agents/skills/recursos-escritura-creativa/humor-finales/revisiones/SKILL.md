@@ -36,6 +36,10 @@ Alcance **relato** (proceso). Lee `revision.md`, notas del escritor, y opcionalm
 
 Rama grill o criterios evaluar solo. Sin ficheros.
 
+## Siguiente paso
+
+Manuscrito listo tras beta o 3.0 → pack [publicacion](../../publicacion/SKILL.md): `publicacion-envio` (tradicional) o `publicacion-autoedicion` (autoedición).
+
 ## No hacer
 
 Lo de `comun.md`. No editar caps del relato en nombre de «revisión» sin permiso. No sustituir `chapter-editor` en evaluación de prosa de un cap.
