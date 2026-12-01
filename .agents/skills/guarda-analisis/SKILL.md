@@ -11,7 +11,8 @@ description: >-
   personaje-motivacion, personaje-limites, caracterizacion,
   caracterizacion-dialogo, caracterizacion-descripcion, caracterizacion-accion,
   caracterizacion-introspeccion, humor-finales, humor, finales,
-  revisiones, magia-primera-ley,
+  revisiones, publicacion, publicacion-via, publicacion-envio,
+  publicacion-autoedicion, publicacion-promocion, magia-primera-ley,
   magia-segunda-ley, magia-tercera-ley o cuando el usuario
   diga "sube el análisis", "guarda feedback en Notion", "guarda-analisis" o
   "sube todos los análisis".
@@ -103,6 +104,7 @@ Clave = texto del heading **sin fecha**. Match = `starts with` `## {clave}`.
 | humor-finales cap | `Humor y finales — Cap {N}` | `<ruta>/analisis_humor_finales_cap{N}.md` | `Análisis — Cap {N}` |
 | humor-finales relato | `Humor y finales — Relato` | `<ruta>/analisis_humor_finales.md` | `Análisis — Relato` |
 | revisiones relato | `Revisión — Relato` | `<ruta>/analisis_revision.md` | `Análisis — Relato` |
+| publicacion relato | `Publicación — Relato` | `<ruta>/analisis_publicacion.md` | `Análisis — Relato` |
 
 
 Fecha = día de la subida, `YYYY-MM-DD`.
@@ -144,6 +146,7 @@ Página `Análisis — Relato`:
 8. `Magia — Relato`
 9. `Humor y finales — Relato`
 10. `Revisión — Relato`
+11. `Publicación — Relato`
 
 Al insertar uno nuevo, colocarlo según esa lista (después del anterior existente, antes del siguiente). No reordenar el resto.
 
@@ -202,3 +205,4 @@ Tras guardar el `.md` local, las skills de análisis **ejecutan esta skill** (un
 - `caracterizacion` / `caracterizacion-dialogo` / `caracterizacion-descripcion` / `caracterizacion-accion` / `caracterizacion-introspeccion` → mismo padre, toggle `Caracterización — Cap {N}` o `Caracterización — Relato` (informe compartido)
 - `humor-finales` / `humor` / `finales` → padre `Análisis — Cap {N}` o `Análisis — Relato`, toggle `Humor y finales — Cap {N}` o `Humor y finales — Relato` (informe compartido)
 - `revisiones` → padre `Análisis — Relato`, toggle `Revisión — Relato`
+- `publicacion` / `publicacion-via` / `publicacion-envio` / `publicacion-autoedicion` / `publicacion-promocion` → padre `Análisis — Relato`, toggle `Publicación — Relato` (informe compartido)
