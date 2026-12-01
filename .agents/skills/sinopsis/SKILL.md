@@ -16,6 +16,8 @@ Afilar el **storyboard** de la obra. No inventar desenlace. No entrevista en fr�
 
 Respuesta al usuario en **español**.
 
+Backend `storyline`: canon = `Research/Sinopsis.md`, una sola copia, sin Notion (`storyline/mapa.md`). Donde diga `Roadmap` o `sinopsis.md`, ese fichero.
+
 ## Capas (no mezclar)
 
 | Path | Qué es |

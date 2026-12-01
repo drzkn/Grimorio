@@ -7,6 +7,8 @@ description: Exporta los capítulos de una página Notion a archivos .md individ
 
 Buscar página Notion por nombre → detectar BD hija "capítulos" → volcar cada capítulo como `.md` individual.
 
+Backend `storyline`: solo como migración pedida. Destino y frontmatter según `storyline/mapa.md`.
+
 ## Flujo
 
 1. **Nombre de página**: si el usuario no lo dio, usar `notion_query` de `.cursor/relato-activo.md` (skill `iniciar-relato`). Si tampoco hay activo, preguntar

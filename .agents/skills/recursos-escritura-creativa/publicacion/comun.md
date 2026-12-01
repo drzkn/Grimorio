@@ -19,6 +19,8 @@ Aviso general: cifras, porcentajes y prácticas de plataformas son orientativos 
 
 `<ruta>` / `nombre` / `notion_query` = `.cursor/relato-activo.md` (skill `iniciar-relato`).
 
+**Backend `storyline`:** las rutas de la tabla anterior no aplican tal cual. Usar `storyline/mapa.md`: `publicacion.md` → `Research/Publicación.md`; `carta_presentacion.md` → `Research/Carta de presentación.md`; `analisis_publicacion.md` → `Revisiones/Análisis publicación.md`. `sinopsis.md` → `Research/Sinopsis.md`. Sin `type:` en el frontmatter de esos ficheros (ver `mapa.md`).
+
 Alcance **siempre relato**. No hay alcance por capítulo.
 
 ## Entrada: confirmar pilares y camino

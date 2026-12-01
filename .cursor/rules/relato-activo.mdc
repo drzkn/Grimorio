@@ -7,6 +7,7 @@ alwaysApply: true
 
 Antes de análisis, contexto, copia Notion, lectura, ilustración, sinopsis o sugerencia de capítulos: leer `.cursor/relato-activo.md`.
 
-- Si falta, o el usuario cambia de obra: skill `iniciar-relato`.
-- `ruta`, `nombre`, `slug`, `notion_query` salen de ese fichero.
+- Si falta, le falta `backend`, o el usuario cambia de obra: skill `iniciar-relato`.
+- `backend`, `ruta`, `nombre`, `slug`, `notion_query`, `serie` salen de ese fichero.
+- `backend: storyline` → `.agents/skills/storyline/mapa.md` manda sobre rutas y pasos Notion de cada skill.
 - Skills son plantillas. No asumir un relato concreto.
