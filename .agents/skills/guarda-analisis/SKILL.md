@@ -21,6 +21,8 @@ description: >-
 
 Espejo local → Notion. **No genera** el análisis. Fuente = ficheros `.md` locales.
 
+Backend `storyline`: no aplica. Seguir `storyline/mapa.md` → «Feedback al plugin».
+
 **Invariante:** un padre Notion **por capítulo** (o uno `Relato`), **fila de la BD hija `Revisiones`**, título con el cap. Cada informe = **un toggle heading 2** en ese padre. Capitulos queda intacto.
 
 Respuesta al usuario en **español**.

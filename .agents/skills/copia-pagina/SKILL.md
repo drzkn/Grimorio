@@ -7,6 +7,8 @@ description: Busca una página de Notion por nombre y vuelca su contenido en un 
 
 Buscar página Notion por nombre → volcar contenido como `.md` en el proyecto.
 
+Backend `storyline`: solo como migración pedida. Destino según `storyline/mapa.md`.
+
 ## Flujo
 
 1. **Nombre de página**: si el usuario no lo dio, usar `notion_query` de `.cursor/relato-activo.md` (skill `iniciar-relato`). Si tampoco hay activo, preguntar
