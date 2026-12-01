@@ -27,9 +27,8 @@ Dos o tres pilares, o «humor y clímax» / «trabaja el final». `|foco|=1` →
 3. Entrada protocolo + `comun.md`.
 4. `|foco|=1` → pilar autónomo; fin.
 5. Dependencias `comun.md`.
-6. Carga mínima: teoría **solo** pilares en foco; marco si `|foco|>1` **y** no evaluar 2–N. Semilla: `humor-finales.md`, `revision.md`, `promesas.md`.
+6. Carga mínima: teoría **solo** pilares en foco; marco si `|foco|>1`. Semilla: `humor-finales.md`, `revision.md`, `promesas.md`.
 
 Grill: **humor → finales → revisiones** → `humor-finales.md` y/o `revision.md`.
 
-Evaluar 2–N: [grill-protocol.md](../grill-protocol.md) § Evaluar (`|foco|≥2`) — `eval_cli` en [index.json](../index.json).
-Evaluar 1: informe merge en chat → `guarda-analisis`.
+Evaluar: informe merge → `guarda-analisis`.

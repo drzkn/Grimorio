@@ -28,9 +28,8 @@ Dos o más leyes, o «pulir la magia» / «sistema de magia». `|foco|=1` → le
 3. Entrada protocolo + `comun.md`. Genérico: proponer las cuatro, no asumirlas.
 4. `|foco|=1` → pilar autónomo; fin.
 5. Dependencias si `cero` ∉ `foco`.
-6. Carga mínima: teoría **solo** leyes en foco; marco si `|foco|>1` **y** no evaluar 2–N.
+6. Carga mínima: teoría **solo** leyes en foco; marco si `|foco|>1`.
 
 Grill: orden **cero → segunda → primera → tercera** → un `sistema_magia.md` → pregunta PPR si aplica.
 
-Evaluar 2–N: [grill-protocol.md](../grill-protocol.md) § Evaluar (`|foco|≥2`) — `eval_cli` en [index.json](../index.json).
-Evaluar 1: un informe en chat → `guarda-analisis`.
+Evaluar: un informe → `guarda-analisis`.

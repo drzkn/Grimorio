@@ -27,11 +27,10 @@ Dos o tres pilares, o «trabaja PPR». `|foco|=1` → leer skill del pilar; para
 3. Entrada protocolo + `comun.md`.
 4. `|foco|=1` → pilar autónomo; fin.
 5. Dependencias `comun.md` si `promesa` ∉ `foco`.
-6. Carga mínima: teoría **solo** pilares en foco; marco `teoria.md` si `|foco|>1` **y** no evaluar 2–N. `esquema.md` si existe (arquetipos). No `construir-trama.md` si hay `esquema.md`.
+6. Carga mínima: teoría **solo** pilares en foco; marco `teoria.md` si `|foco|>1`. `esquema.md` si existe (arquetipos). No `construir-trama.md` si hay `esquema.md`.
 
 Grill 2–3: semilla → árbol promesa → progreso → recompensa → un `promesas.md` → pregunta sinopsis si aplica.
 
-Evaluar 2–N: [grill-protocol.md](grill-protocol.md) § Evaluar (`|foco|≥2`) — `eval_cli` en [index.json](index.json); merge sidecars → informe → `guarda-analisis` si confirmas.
-Evaluar 1: criterios del pilar en chat → informe → `guarda-analisis`.
+Evaluar 2–3: criterios de cada pilar → un informe → `guarda-analisis`.
 
 Delegado: Rama / Evaluar del `SKILL.md` leído + su `teoria.md`.

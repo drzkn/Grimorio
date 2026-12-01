@@ -1,6 +1,5 @@
 {
   "protocolo": "grill-protocol.md",
-  "eval_cli": "scripts/eval-pilar/eval-familia.ts",
   "familias": {
     "ppr": {
       "orquestadora": "SKILL.md",
